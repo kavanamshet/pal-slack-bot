@@ -1,0 +1,61 @@
+{
+  "display_information": {
+    "name": "Pal"
+  },
+  "features": {
+    "bot_user": {
+      "display_name": "Pal",
+      "always_online": true
+    },
+    "app_home": {
+      "home_tab_enabled": true,
+      "messages_tab_enabled": true,
+      "messages_tab_read_only_enabled": true
+    },
+    "shortcuts": [
+      {
+        "name": "Park something",
+        "type": "global",
+        "callback_id": "park_global",
+        "description": "Park something"
+      },
+      {
+        "name": "Save a win",
+        "type": "global",
+        "callback_id": "win_global",
+        "description": "Save a win"
+      },
+      {
+        "name": "Check in with me on this",
+        "type": "message",
+        "callback_id": "park_message",
+        "description": "Check in with me on this"
+      },
+      {
+        "name": "Save this as a win",
+        "type": "message",
+        "callback_id": "win_message",
+        "description": "Save this as a win"
+      }
+    ]
+  },
+  "oauth_config": {
+    "scopes": {
+      "bot": [
+        "chat:write",
+        "commands"
+      ]
+    }
+  },
+  "settings": {
+    "event_subscriptions": {
+      "bot_events": [
+        "app_home_opened"
+      ]
+    },
+    "interactivity": {
+      "is_enabled": true
+    },
+    "socket_mode_enabled": true
+  }
+}
